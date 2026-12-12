@@ -424,6 +424,21 @@ button { font-family: inherit; cursor: pointer; }
 }
 .image-slot-title { font-size: 11px; letter-spacing: .18em; }
 .image-slot-hint { font-size: 9.5px; letter-spacing: .06em; opacity: .65; }
+
+/* 项目现场记录：两张图片 + 一段演示视频 */
+.project-media { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 0 0 30px; }
+.project-media figure { margin: 0; min-width: 0; }
+.project-media .media-video { grid-column: 1 / -1; }
+.project-media img, .project-media video {
+    display: block; width: 100%;
+    border: 1px solid var(--line); background: var(--viz-bg);
+}
+.project-media img { aspect-ratio: 16 / 10; object-fit: contain; padding: 6px; background: var(--surface); }
+.project-media video { aspect-ratio: 16 / 9; object-fit: contain; }
+.project-media figcaption {
+    margin-top: 7px; font-family: var(--mono); font-size: 10px;
+    letter-spacing: .06em; color: var(--muted);
+}
 .project-meta {
     display: flex; align-items: center; justify-content: space-between; gap: 12px;
     padding-bottom: 12px; border-bottom: 1px solid var(--line);

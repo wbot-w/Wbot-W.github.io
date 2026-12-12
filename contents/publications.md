@@ -91,6 +91,8 @@
           <ol class="detail-list"><li>项目面向运动控制降本，采用团队自研Linux EtherCAT网关替代商用控制方案，降低运动控制平台对商用控制器和控制卡的依赖；本人负责Windows客户端开发与联调。</li><li>经TCP行协议连接自研网关，封装单/双轴控制指令：单轴实现JOG、绝对/相对、回零、急停；双轴实现直线/圆弧插补、S曲线限幅、前瞻拐角过渡及A→B耐久往返测试。</li><li>支撑平台功能验证与耐久测试，验证自研网关在单/双轴场景下的可用性；通过S曲线限幅和前瞻拐角过渡提升运动平顺性、降低拐角冲击。</li></ol>
           <h4>技术要点</h4>
           <div class="tag-row"><span>C# WinForms</span><span>ControllerSdk</span><span>TCP 行文本协议</span><span>Linux EtherCAT 网关</span><span>JOG</span><span>S曲线限幅</span><span>前瞻拐角过渡</span><span>A→B 耐久测试</span></div>
+          <h4>现场记录 / 演示</h4>
+          <div class="project-media"><figure><img src="static/assets/media/project-05-console.png" alt="Linux EtherCAT 网关同步控制实验的上位机界面与速度曲线"><figcaption>同步控制实验 · 上位机界面</figcaption></figure><figure><img src="static/assets/media/project-05-setup.jpg" alt="两台伺服电机与笔记本组成的上下位机实验平台"><figcaption>实验平台 · 上位机 + 下位机</figcaption></figure><figure class="media-video"><video controls preload="metadata" poster="static/assets/media/project-05-setup.jpg" src="static/assets/media/project-05-demo.mp4" aria-label="上位机与下位机联动演示视频"></video><figcaption>上下位机联动演示（视频）</figcaption></figure></div>
         </div>
       </details>
     </div>
