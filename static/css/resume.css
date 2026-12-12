@@ -386,7 +386,13 @@ button { font-family: inherit; cursor: pointer; }
     background: var(--viz-bg); border: 1px solid rgba(150, 220, 255, .12);
     overflow: hidden;
 }
-.project-visual img { width: 100%; height: 100%; display: block; transition: transform .7s cubic-bezier(.2, .7, .2, 1); }
+.project-visual img { width: 100%; height: 100%; display: block; object-fit: cover; transition: transform .7s cubic-bezier(.2, .7, .2, 1); }
+/* 项目截图：完整显示界面，不裁掉边角文字 */
+.project-visual--shot img { object-fit: contain; padding: 10px; }
+.project-visual--shot .visual-tag {
+    padding: 4px 9px; border-radius: 3px;
+    background: rgba(4, 20, 26, .82); color: rgba(190, 225, 235, .82);
+}
 .project-card:hover .project-visual img { transform: scale(1.045); }
 .visual-tag {
     position: absolute; top: 14px; left: 16px; z-index: 2;

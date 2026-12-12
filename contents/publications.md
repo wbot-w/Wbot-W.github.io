@@ -6,7 +6,7 @@
 
 <div class="project-grid">
   <article class="project-card" data-category="motion" data-image-slot="01" aria-label="查看项目：三轴机器人项目">
-    <div class="project-visual"><span class="visual-tag">FIG. 01 / MOTION</span><img src="static/assets/img/project-motion.svg" alt="三轴运动轨迹与伺服跟随误差示意图"></div>
+    <div class="project-visual project-visual--shot"><span class="visual-tag">FIG. 01 / MOTION</span><img src="static/assets/img/project-01.png" alt="三轴机器人 ZMotion 运动控制上位机软件截图"></div>
     <div class="project-body">
       <div class="project-meta"><span>01 / 运动控制</span><span>2024-11-2024-12</span></div>
       <h3>三轴机器人项目</h3>
@@ -60,7 +60,7 @@
     </div>
   </article>
   <article class="project-card" data-category="motion" data-image-slot="04" aria-label="查看项目：六轴机械臂上位机与视觉抓取">
-    <div class="project-visual project-visual--empty"><span class="visual-tag">FIG. 04 / ROBOTICS</span><div class="image-slot"><span class="image-slot-mark" aria-hidden="true">＋</span><span class="image-slot-title">PROJECT IMAGE</span><span class="image-slot-hint">配图待补 · project-04</span></div></div>
+    <div class="project-visual project-visual--shot"><span class="visual-tag">FIG. 04 / ROBOTICS</span><img src="static/assets/img/project-04.png" alt="六轴机械臂上位机与 YOLOv8 视觉抓取平台软件截图"></div>
     <div class="project-body">
       <div class="project-meta"><span>04 / 运动控制</span><span>2026-03-2026-06</span></div>
       <h3>六轴机械臂上位机与视觉抓取</h3>
@@ -78,7 +78,7 @@
     </div>
   </article>
   <article class="project-card" data-category="motion" data-image-slot="05" aria-label="查看项目：Windows ↔ Linux TCP 运动控制上位机">
-    <div class="project-visual project-visual--empty"><span class="visual-tag">FIG. 05 / GATEWAY</span><div class="image-slot"><span class="image-slot-mark" aria-hidden="true">＋</span><span class="image-slot-title">PROJECT IMAGE</span><span class="image-slot-hint">配图待补 · project-05</span></div></div>
+    <div class="project-visual project-visual--shot"><span class="visual-tag">FIG. 05 / GATEWAY</span><img src="static/assets/img/project-05.png" alt="Windows 与 Linux TCP 运动控制上位机软件截图"></div>
     <div class="project-body">
       <div class="project-meta"><span>05 / 运动控制</span><span>2026-08-2026-09</span></div>
       <h3>Windows ↔ Linux TCP 运动控制上位机</h3>
