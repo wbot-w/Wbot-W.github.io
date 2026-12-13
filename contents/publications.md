@@ -42,7 +42,7 @@
     </div>
   </article>
   <article class="project-card" data-category="vision" data-image-slot="03" aria-label="查看项目：基于Halcon的汽车充电口识别与粗定位">
-    <div class="project-visual"><span class="visual-tag">FIG. 03 / LOCALIZATION</span><img src="static/assets/img/project-localization.svg" alt="充电口形状匹配与九点手眼标定坐标映射示意图"></div>
+    <div class="project-visual project-visual--shot"><span class="visual-tag">FIG. 03 / LOCALIZATION</span><img src="static/assets/media/project-03-match.jpg" alt="Halcon 形状匹配识别汽车充电口，匹配分数 0.997"></div>
     <div class="project-body">
       <div class="project-meta"><span>03 / 机器视觉</span><span>2025-08-2025-10</span></div>
       <h3>基于Halcon的汽车充电口识别与粗定位</h3>
@@ -55,6 +55,8 @@
           <ol class="detail-list"><li>采集并标注 200+ 组多角度充电口图像，结合直方图均衡化与非局部均值去噪提升关键特征对比度</li><li>融合形状匹配与几何约束分析，实现充电口区域快速识别</li><li>完成相机标定与手眼标定（9 点法），建立像素坐标到机械臂基座坐标系的映射模型</li></ol>
           <h4>技术要点</h4>
           <div class="tag-row"><span>Halcon</span><span>200+ 组样本</span><span>直方图均衡化</span><span>非局部均值去噪</span><span>形状匹配</span><span>几何约束</span><span>相机标定</span><span>9 点手眼标定</span><span>坐标系映射</span></div>
+          <h4>识别效果 / 演示</h4>
+          <div class="project-media"><figure><img src="static/assets/media/project-03-match.jpg" alt="Halcon 形状匹配成功，充电口定位框与匹配分数界面"><figcaption>形状匹配 · 充电口定位（分数 0.997）</figcaption></figure><figure><img src="static/assets/media/project-03-result.jpg" alt="双模型匹配结果与像素坐标输出界面"><figcaption>双模型匹配 · 坐标输出</figcaption></figure><figure class="media-video"><video controls preload="metadata" src="static/assets/media/project-03-demo.mp4" aria-label="充电口识别与定位演示视频"></video><figcaption>识别与定位演示（视频）</figcaption></figure></div>
         </div>
       </details>
     </div>
@@ -92,7 +94,7 @@
           <h4>技术要点</h4>
           <div class="tag-row"><span>C# WinForms</span><span>ControllerSdk</span><span>TCP 行文本协议</span><span>Linux EtherCAT 网关</span><span>JOG</span><span>S曲线限幅</span><span>前瞻拐角过渡</span><span>A→B 耐久测试</span></div>
           <h4>现场记录 / 演示</h4>
-          <div class="project-media"><figure><img src="static/assets/media/project-05-console.png" alt="Linux EtherCAT 网关同步控制实验的上位机界面与速度曲线"><figcaption>同步控制实验 · 上位机界面</figcaption></figure><figure><img src="static/assets/media/project-05-setup.jpg" alt="两台伺服电机与笔记本组成的上下位机实验平台"><figcaption>实验平台 · 上位机 + 下位机</figcaption></figure><figure class="media-video"><video controls preload="metadata" poster="static/assets/media/project-05-setup.jpg" src="static/assets/media/project-05-demo.mp4" aria-label="上位机与下位机联动演示视频"></video><figcaption>上下位机联动演示（视频）</figcaption></figure></div>
+          <div class="project-media"><figure><img src="static/assets/media/project-05-console.png" alt="Linux EtherCAT 网关同步控制实验的上位机界面与速度曲线"><figcaption>同步控制实验 · 上位机界面</figcaption></figure><figure><img src="static/assets/media/project-05-setup.jpg" alt="两台伺服电机与笔记本组成的上下位机实验平台"><figcaption>实验平台 · 上位机 + 下位机</figcaption></figure><figure class="media-video"><video controls preload="metadata" src="static/assets/media/project-05-demo.mp4" aria-label="上位机与下位机联动演示视频"></video><figcaption>上下位机联动演示（视频）</figcaption></figure></div>
         </div>
       </details>
     </div>
